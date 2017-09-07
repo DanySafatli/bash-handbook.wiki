@@ -12,7 +12,7 @@
 * `# vi /etc/modprobe.d/ip_tables.conf`
 * `blacklist ip_tables`
 * To prevent the module from ever loading, create a configuration file for the iptables module in modprobe.d directory use "blacklist" and add the name of the module.
-* `# vi /etc/modprobe.d/blacklist.conf
-* install ip_tables /bin/false
+* `# vi /etc/modprobe.d/blacklist.conf`
+* `install ip_tables /bin/false`
 * This file when saved, will prohibit anyone from setting the module manually
 
