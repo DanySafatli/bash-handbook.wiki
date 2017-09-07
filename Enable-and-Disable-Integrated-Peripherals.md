@@ -11,6 +11,8 @@
 * -r switch removes loaded modules from memory. This is removed until the system kernel is refreshed or restarted
 * `# vi /etc/modprobe.d/ip_tables.conf`
 * `blacklist ip_tables`
-* To prevent the module from ever loading, create a configuration file for the iptables module in modprobe.d directory use "blacklist"
-
+* To prevent the module from ever loading, create a configuration file for the iptables module in modprobe.d directory use "blacklist" and add the name of the module.
+* `# vi /etc/modprobe.d/blacklist.conf
+* install ip_tables /bin/false
+* This file when saved, will prohibit anyone from setting the module manually
 
