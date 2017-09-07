@@ -6,9 +6,9 @@
 * Use the less pipe to bring up sections starting with the top first
 * `# lsmod | grep cdrom`
 * Command that will search and display results with cdrom module
-`# modprobe -r iptables`
+* `# modprobe -r iptables`
 * -r switch removes loaded modules from memory. This is removed until the system kernel is refreshed or restarted
-`# vi /etc/modprobe.d/ip_tables.conf`
-`blacklist ip_tables`
+* `# vi /etc/modprobe.d/ip_tables.conf`
+* `blacklist ip_tables`
 _* To prevent the module from ever loading, create a configuration file for the iptables module in modprobe.d directory use "blacklist"_
 
