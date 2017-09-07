@@ -1,3 +1,3 @@
 * Determine and configure Hardware Settings Objective
-`# lsmod`
+* `# lsmod`
 * list modules that are running in memory
